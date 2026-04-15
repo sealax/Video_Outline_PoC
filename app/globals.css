@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f4efe7;
+  --surface: rgba(255, 252, 247, 0.86);
+  --surface-strong: #fffdf9;
+  --border: rgba(66, 49, 31, 0.14);
+  --text: #1f1a17;
+  --muted: #675a4d;
+  --accent: #ab4e2d;
+  --accent-soft: #f2d6c8;
+  --success: #166534;
+  --warning: #92400e;
+  --danger: #b42318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(239, 200, 169, 0.45), transparent 28%),
+    radial-gradient(circle at top right, rgba(205, 226, 232, 0.55), transparent 24%),
+    linear-gradient(180deg, #f8f3ec 0%, #f4efe7 100%);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.card-shadow {
+  box-shadow: 0 18px 40px rgba(64, 46, 28, 0.08);
+}
+
+.grain {
+  position: relative;
+}
+
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.06)),
+    radial-gradient(rgba(73, 53, 33, 0.03) 0.8px, transparent 0.8px);
+  background-size: auto, 12px 12px;
+  pointer-events: none;
+  border-radius: inherit;
+}
